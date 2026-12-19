@@ -4,6 +4,6 @@ def adder(*ar):
 		sum =sum + next
 	return sum
 	
-print adder(2,3)
-print adder("spam","eggs")
-print adder([1,2,3],[4,5,6])
+print(adder(2,3))
+print(adder("spam","eggs"))
+print(adder([1,2,3],[4,5,6]))
